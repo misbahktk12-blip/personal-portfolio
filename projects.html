@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Filterable portfolio showcase of web, programming, and design projects by Your Name." />
+  <title>Projects — Your Name</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">YN</span>
+        <span>Your Name</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to dark mode"></button>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Project Showcase</span>
+        <h1>Things I've built &amp; practiced.</h1>
+        <p>Filter projects by category and click any card's details button to inspect its highlights and technologies. Replace placeholders with your own coursework links anytime.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="web">Web Development</button>
+          <button type="button" class="filter-btn" data-filter="programming">Programming</button>
+          <button type="button" class="filter-btn" data-filter="design">UI &amp; Design</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card reveal"
+            data-category="web"
+            data-category-label="Web Development"
+            data-title="Multi-Page Personal Portfolio"
+            data-image="assets/project-portfolio.svg"
+            data-tech="HTML5, CSS3, JavaScript, Responsive Grid, LocalStorage"
+            data-details="Developed for COMP-105 (Fundamentals of ICT) Assignment 4 at PAF-IAST. This website is built across five linked HTML pages with shared styling, a persistent light/dark theme switcher, project category filtering, interactive modal dialogs, and a validated contact form."
+            data-highlights="Five dedicated pages: Home, About, Skills, Projects, and Contact|Mobile-first responsive layout with accessible navigation menu|Zero external framework dependencies — pure HTML, CSS &amp; JS">
+            <div class="project-thumb">
+              <img src="assets/project-portfolio.svg" alt="Multi-Page Personal Portfolio preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Web</span>
+                <span class="badge">COMP-105</span>
+              </div>
+              <h3>Multi-Page Personal Portfolio</h3>
+              <p>Complete 5-page portfolio with light/dark mode, filtering, modals, and form validation.</p>
+              <div class="project-footer">
+                <span class="badge">Featured</span>
+                <button type="button" class="btn btn-primary btn-sm" data-project-open>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="web"
+            data-category-label="Web Development"
+            data-title="Semester Study Planner"
+            data-image="assets/project-tracker.svg"
+            data-tech="HTML5, CSS3, JavaScript, LocalStorage"
+            data-details="A clean student task organizer that helps keep track of weekly assignments, lab tasks, and quiz dates. Users can add, check off, and remove study tasks while saving progress directly in the browser."
+            data-highlights="Priority badges and progress bar summarizing completed tasks|Data persists between refreshes using browser localStorage|Clean layout designed for quick daily check-ins">
+            <div class="project-thumb">
+              <img src="assets/project-tracker.svg" alt="Semester Study Planner preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Web</span>
+                <span class="badge">JavaScript</span>
+              </div>
+              <h3>Semester Study Planner</h3>
+              <p>Lightweight assignment and quiz tracker with progress bars and browser storage.</p>
+              <div class="project-footer">
+                <span class="badge">Mini Project</span>
+                <button type="button" class="btn btn-primary btn-sm" data-project-open>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="programming"
+            data-category-label="Programming"
+            data-title="PAF-IAST GPA Calculator"
+            data-image="assets/project-gpa.svg"
+            data-tech="JavaScript, HTML Forms, Algorithm Logic"
+            data-details="An interactive calculator concept that computes credit-hour weighted semester GPA from letter grades and course credits. Designed to help first-semester students plan academic targets."
+            data-highlights="Supports adding/removing courses dynamically|Real-time credit-hour weighting and input validation|Clear breakdown of total grade points earned">
+            <div class="project-thumb">
+              <img src="assets/project-gpa.svg" alt="PAF-IAST GPA Calculator preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Programming</span>
+                <span class="badge">Logic</span>
+              </div>
+              <h3>PAF-IAST GPA Calculator</h3>
+              <p>Credit-hour weighted GPA estimator with instant summary and target planning.</p>
+              <div class="project-footer">
+                <span class="badge">Tool</span>
+                <button type="button" class="btn btn-primary btn-sm" data-project-open>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="programming"
+            data-category-label="Programming"
+            data-title="AI Basics Quiz App"
+            data-image="assets/project-quiz.svg"
+            data-tech="JavaScript, JSON Arrays, DOM Updates"
+            data-details="A multiple-choice quiz web app built to revise Fundamentals of ICT and introductory Artificial Intelligence concepts. Tracks score, gives instant answer feedback, and lets students retry."
+            data-highlights="Question bank stored as structured JavaScript objects|Instant right/wrong feedback with score summary|Keyboard-friendly option buttons">
+            <div class="project-thumb">
+              <img src="assets/project-quiz.svg" alt="AI Basics Quiz App preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Programming</span>
+                <span class="badge">Quiz</span>
+              </div>
+              <h3>AI Basics Quiz App</h3>
+              <p>Interactive multiple-choice revision tool for ICT and introductory AI terms.</p>
+              <div class="project-footer">
+                <span class="badge">Practice</span>
+                <button type="button" class="btn btn-primary btn-sm" data-project-open>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="design"
+            data-category-label="UI &amp; Design"
+            data-title="Haripur Campus Guide UI"
+            data-image="assets/project-campus.svg"
+            data-tech="Figma, Color Systems, Typography, UI Wireframes"
+            data-details="A visual UI concept designed to help new students navigate campus departments, timetables, library hours, and student societies through clean card layouts and warm visual accents."
+            data-highlights="Reusable typography and color token palette|Card-based mobile screen layouts for quick scanning|High-contrast readability checked across light backgrounds">
+            <div class="project-thumb">
+              <img src="assets/project-campus.svg" alt="Haripur Campus Guide UI preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Design</span>
+                <span class="badge">Figma</span>
+              </div>
+              <h3>Haripur Campus Guide UI</h3>
+              <p>Visual design concept helping freshers explore campus facilities and timetables.</p>
+              <div class="project-footer">
+                <span class="badge">Concept</span>
+                <button type="button" class="btn btn-primary btn-sm" data-project-open>View Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal"
+            data-category="web"
+            data-category-label="Web Development"
+            data-title="Haripur Weather Card"
+            data-image="assets/project-weather.svg"
+            data-tech="HTML5, CSS3, Fetch API, Responsive Card"
+            data-details="A front-end weather dashboard layout designed for viewing daily temperature, humidity, and a 4-day outlook for Haripur and nearby cities."
+            data-highlights="Clean dark glass card styling with crisp icons|Structured layout ready to plug into a free weather API|Responsive grid that adapts cleanly to mobile screens">
+            <div class="project-thumb">
+              <img src="assets/project-weather.svg" alt="Haripur Weather Card preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Web</span>
+                <span class="badge">API Ready</span>
+              </div>
+              <h3>Haripur Weather Card</h3>
+              <p>Minimal forecast dashboard layout with current conditions and 4-day outlook.</p>
+              <div class="project-footer">
+                <span class="badge">Demo</span>
+                <button type="button" class="btn btn-primary btn-sm" data-project-open>View Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Project Details Modal -->
+  <div id="projectModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <img id="modalImg" class="modal-image" src="" alt="" />
+      <div class="modal-body">
+        <div class="modal-head">
+          <div>
+            <span id="modalCategory" class="badge badge-accent" style="margin-bottom: 0.45rem;"></span>
+            <h2 id="modalTitle" style="margin: 0;"></h2>
+          </div>
+          <button id="modalClose" class="icon-btn" type="button" aria-label="Close modal">✕</button>
+        </div>
+        <p id="modalDesc" style="margin-top: 0.8rem;"></p>
+        <h3 style="font-size: 1rem; margin-top: 1.1rem;">Key Highlights</h3>
+        <ul id="modalHighlights" style="margin: 0.4rem 0 1.2rem; padding-left: 1.25rem; color: var(--text-muted);"></ul>
+        <h3 style="font-size: 1rem;">Technologies</h3>
+        <div id="modalTech" class="project-tags" style="margin-top: 0.5rem;"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span class="js-year">2026</span> Your Name · BS AI, PAF-IAST Haripur</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="scrollTop" class="scroll-top" type="button" aria-label="Scroll to top">↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
