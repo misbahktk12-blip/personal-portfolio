@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Profile avatar placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bg)"/>
+  <circle cx="320" cy="84" r="72" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="76" cy="328" r="88" fill="#2dd4bf" fill-opacity="0.08"/>
+  <circle cx="200" cy="158" r="58" fill="#e2e8f0" fill-opacity="0.92"/>
+  <path d="M98 336c8-64 46-98 102-98s94 34 102 98c0 12-9 22-22 22H120c-13 0-22-10-22-22z" fill="#e2e8f0" fill-opacity="0.92"/>
+  <rect x="130" y="368" width="140" height="6" rx="3" fill="url(#accent)"/>
+</svg>
