@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Weather dashboard project illustration">
+  <defs>
+    <linearGradient id="p6bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#p6bg)"/>
+  <rect x="86" y="48" width="468" height="284" rx="18" fill="#0f172a" fill-opacity="0.88"/>
+  <circle cx="182" cy="136" r="36" fill="#fbbf24"/>
+  <path d="M168 176c0-18 14-32 32-32 14 0 26 9 30 22 14 2 24 14 24 28 0 16-13 28-28 28h-58c-15 0-28-12-28-28s12-26 28-28z" fill="#e2e8f0"/>
+  <text x="310" y="164" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="700" fill="#ffffff">19°C</text>
+  <rect x="312" y="180" width="160" height="14" rx="5" fill="#94a3b8"/>
+  <rect x="122" y="246" width="84" height="58" rx="10" fill="#1e293b"/>
+  <rect x="224" y="246" width="84" height="58" rx="10" fill="#1e293b"/>
+  <rect x="326" y="246" width="84" height="58" rx="10" fill="#1e293b"/>
+  <rect x="428" y="246" width="84" height="58" rx="10" fill="#1e293b"/>
+</svg>
