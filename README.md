@@ -1,6 +1,6 @@
 # Personal Portfolio Website — COMP-105 Assignment 4
 
-A responsive **multi-page** personal portfolio built with pure **HTML5, CSS3, and JavaScript** (no frameworks or build tools required).
+Personal portfolio website for **Muhammad Misbah Ul Haq** (`B26F0193AI091`, Section `BAI26F`), BS Artificial Intelligence at **PAF-IAST, Haripur**, built with pure **HTML5, CSS3, and JavaScript** (no frameworks or build tools required).
 
 ## Folder Structure
 
