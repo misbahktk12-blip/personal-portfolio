@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website of Your Name, BS Artificial Intelligence student at PAF-IAST, Haripur." />
+  <title>Your Name — Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">YN</span>
+        <span>Your Name</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to dark mode"></button>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">PAF-IAST · Haripur · BAI26F</span>
+          <h1>Hi, I'm <span class="gradient-text">Your Name</span></h1>
+          <div class="hero-typing">
+            <span id="typingText">BS Artificial Intelligence Student</span><span class="cursor" aria-hidden="true"></span>
+          </div>
+          <p class="hero-desc">
+            I am a 1st-semester BS Artificial Intelligence student at Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology (PAF-IAST). I build clean, responsive websites and enjoy turning ideas into practical software.
+          </p>
+          <div class="hero-cta">
+            <a href="projects.html" class="btn btn-primary">Explore My Projects</a>
+            <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+          </div>
+          <div class="hero-meta">
+            <span>📍 Haripur, Pakistan</span>
+            <span>🎓 School of Computing Sciences</span>
+            <span>💻 COMP-105 Portfolio</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card">
+            <img src="assets/avatar-placeholder.svg" alt="Portrait placeholder for Your Name" />
+            <div class="avatar-status">
+              <span><span class="status-dot" aria-hidden="true"></span>Open to learning</span>
+              <span class="badge badge-accent">1st Sem</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <article class="stat-card">
+            <div class="stat-value">6+</div>
+            <div class="stat-label">Academic &amp; Personal Projects</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value">5</div>
+            <div class="stat-label">Dedicated Portfolio Pages</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value">4+</div>
+            <div class="stat-label">Core Technologies Learning</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-value">100%</div>
+            <div class="stat-label">Responsive Design</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <h2>What I Focus On</h2>
+            <p>Combining strong computing fundamentals with clean visual design as I progress through my AI degree.</p>
+          </div>
+          <a href="about.html" class="btn btn-ghost">More about me →</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">🌐</div>
+            <h3>Web Development</h3>
+            <p>Semantic HTML5 structure, modern CSS3 layouts (Flexbox &amp; Grid), responsive design, and interactive vanilla JavaScript.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">🧠</div>
+            <h3>AI &amp; Problem Solving</h3>
+            <p>Building strong foundations in logic, algorithms, mathematics, and Python as stepping stones into Artificial Intelligence.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">🎨</div>
+            <h3>UI &amp; Accessibility</h3>
+            <p>Designing readable interfaces with clear hierarchy, light/dark themes, keyboard support, and mobile-first ergonomics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <h2>Featured Projects</h2>
+            <p>A quick look at selected coursework and self-learning builds. Visit the Projects page for filtering and full details.</p>
+          </div>
+          <a href="projects.html" class="btn btn-ghost">View all projects →</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/project-portfolio.svg" alt="Personal Portfolio Website preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Web</span>
+                <span class="badge">HTML/CSS/JS</span>
+              </div>
+              <h3>Multi-Page Portfolio Website</h3>
+              <p>Five-page personal site with dark/light mode, project filtering, modal views, and validated contact form.</p>
+              <div class="project-footer">
+                <span class="badge">COMP-105</span>
+                <a href="projects.html" class="btn btn-ghost btn-sm">Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/project-tracker.svg" alt="Semester Study Planner preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Web</span>
+                <span class="badge">JavaScript</span>
+              </div>
+              <h3>Semester Study Planner</h3>
+              <p>Task tracker for managing lecture notes, quiz deadlines, and assignment progress with local storage.</p>
+              <div class="project-footer">
+                <span class="badge">Mini Project</span>
+                <a href="projects.html" class="btn btn-ghost btn-sm">Details →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-thumb">
+              <img src="assets/project-gpa.svg" alt="CGPA Calculator preview" />
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="badge badge-accent">Programming</span>
+                <span class="badge">Logic</span>
+              </div>
+              <h3>PAF-IAST GPA Calculator</h3>
+              <p>Credit-hour weighted GPA estimator supporting letter grades and instant semester summary output.</p>
+              <div class="project-footer">
+                <span class="badge">Tool</span>
+                <a href="projects.html" class="btn btn-ghost btn-sm">Details →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2>Let's connect and build something great.</h2>
+            <p>Whether you'd like to collaborate on a university project, share feedback, or say hello, feel free to reach out.</p>
+          </div>
+          <a href="contact.html" class="btn btn-primary">Send a Message</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span class="js-year">2026</span> Your Name · BS AI, PAF-IAST Haripur</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="scrollTop" class="scroll-top" type="button" aria-label="Scroll to top">↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
